@@ -29,10 +29,6 @@ payload:
 # > JetBrains AI
   - HOST-SUFFIX,grazie.ai
 
-# > Meta
-  - HOST-SUFFIX,meta.ai
-  - HOST-SUFFIX,meta.com
-
 
 # > Microsoft Copilot
   - HOST,api.msn.com
@@ -65,7 +61,3 @@ payload:
 # > Poe
   - HOST-SUFFIX,poe.com
   - HOST-SUFFIX,poecdn.net
-
-# > xAI/Grok
-  - HOST-SUFFIX,x.ai
-  - HOST-SUFFIX,grok.com
