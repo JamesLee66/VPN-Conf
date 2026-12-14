@@ -4,5 +4,5 @@
 # UPDATED: 2025-06-06 09:15:10
 # HOST: 2
 # TOTAL: 2
-HOST,apps.apple.com
-HOST,itunes.apple.com
+DOMAIN,apps.apple.com
+DOMAIN,itunes.apple.com

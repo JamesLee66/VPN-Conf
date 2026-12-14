@@ -5,7 +5,7 @@
 # HOST-KEYWORD: 1
 # HOST-SUFFIX: 3
 # TOTAL: 4
-HOST-SUFFIX,weibo.cn
-HOST-SUFFIX,weibo.com
-HOST-SUFFIX,weibocdn.com
-HOST-KEYWORD,weibo
+DOMAIN-SUFFIX,weibo.cn
+DOMAIN-SUFFIX,weibo.com
+DOMAIN-SUFFIX,weibocdn.com
+DOMAIN-KEYWORD,weibo
