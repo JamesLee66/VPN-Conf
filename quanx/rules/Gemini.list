@@ -1,21 +1,63 @@
 # NAME: Gemini
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:02
-# HOST: 3
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev/
+# UPDATED: 2026-11-28 18:25:42
+# HOST: 17
+# HOST-SUFFIX: 35
 # HOST-KEYWORD: 3
-# HOST-SUFFIX: 7
-# TOTAL: 13
-DOMAIN,ai.google.dev
-DOMAIN,alkalimakersuite-pa.clients6.google.com
-DOMAIN,makersuite.google.com
-DOMAIN-SUFFIX,bard.google.com
-DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
-DOMAIN-SUFFIX,apis.google.com
-DOMAIN-KEYWORD,colab
-DOMAIN-KEYWORD,developerprofiles
-DOMAIN-KEYWORD,generativelanguage
+
+HOST,ai.google.dev
+HOST,alkalicore-pa.clients6.google.com
+HOST,alkalimakersuite-pa.clients6.google.com
+HOST,antigravity-pa.googleapis.com
+HOST,antigravity.googleapis.com
+HOST,appsgenaiserver-pa.clients.google.com
+HOST,appsgenaiserver-pa.clients6.google.com
+HOST,appsgenaiserver-pa.googleapis.com
+HOST,cloudaicompanion.googleapis.com
+HOST,cloudcode-pa.googleapis.com
+HOST,daily-cloudcode-pa.googleapis.com
+HOST,geminiweb-pa.clients.google.com
+HOST,geminiweb-pa.clients6.google.com
+HOST,makersuite.google.com
+HOST,notebooklm-pa.googleapis.com
+HOST,notebooklm.googleapis.com
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com
+HOST-SUFFIX,ai.studio
+HOST-SUFFIX,aicode.googleapis.com
+HOST-SUFFIX,aida.googleapis.com
+HOST-SUFFIX,aisandbox-pa.googleapis.com
+HOST-SUFFIX,aistudio.google.com
+HOST-SUFFIX,antigravity-unleash.goog
+HOST-SUFFIX,antigravity.google
+HOST-SUFFIX,apis.google.com
+HOST-SUFFIX,bard.google.com
+HOST-SUFFIX,deepmind.com
+HOST-SUFFIX,deepmind.google
+HOST-SUFFIX,flow.google
+HOST-SUFFIX,flow.google.com
+HOST-SUFFIX,geller-pa.googleapis.com
+HOST-SUFFIX,gemini.google
+HOST-SUFFIX,gemini.google.com
+HOST-SUFFIX,gemini.gstatic.com
+HOST-SUFFIX,gemma.ai
+HOST-SUFFIX,generativeai.google
+HOST-SUFFIX,generativelanguage.googleapis.com
+HOST-SUFFIX,jules.google
+HOST-SUFFIX,jules.google.com
+HOST-SUFFIX,labs.google
+HOST-SUFFIX,labs.google.com
+HOST-SUFFIX,labstailwind.pa.googleapis.com
+HOST-SUFFIX,makersuite.google.com
+HOST-SUFFIX,notebook.google
+HOST-SUFFIX,notebook.google.com
+HOST-SUFFIX,notebooklm.google
+HOST-SUFFIX,notebooklm.google.com
+HOST-SUFFIX,opal.google
+HOST-SUFFIX,opal.google.com
+HOST-SUFFIX,proactivebackend-pa.googleapis.com
+HOST-SUFFIX,robinfrontend-pa.googleapis.com
+HOST-SUFFIX,stitch.withgoogle.com
+HOST-KEYWORD,colab
+HOST-KEYWORD,developerprofiles
+HOST-KEYWORD,generativelanguage
